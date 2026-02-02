@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specal Template</title>
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- My CSS -->
+    <link rel="stylesheet" href="CSS/master.css">
+</head>
+
+<body>
+    <div class="settings-box">
+        <div class="icon"><i class="fa fa-gear "></i></div>
+        <div class="setting-container">
+            <div class="option-box">
+                <h4>Theme Color </h4>
+                <ul class="color-list">
+                    <li class="active" data-color="#ff9800"></li>
+                    <li data-color="#e91e63"></li>
+                    <li data-color="#03a9f4"></li>
+                    <li data-color="#4caf50"></li>
+                    <li data-color="#ffeb3b"></li>
+                </ul>
+            </div>
+            <div class="option-box">
+                <h4>Random Background</h4>
+                <div class="random-backgrounds">
+                    <span class="yes active">Yes</span>
+                    <span class="no">No</span>
+                </div>
+            </div>
+            <div class="option-box">
+                <h4>Show Bullets</h4>
+                <div class="show-bullets">
+                    <span class="yes active">Yes</span>
+                    <span class="no">No</span>
+                </div>
+            </div>
+            <button class="rest">Reset</button>
+        </div>
+    </div>
+    <div class="nav-bullets">
+        <div class="bullet" data-section=".about-us">
+            <div class="tooltip">About US</div>
+        </div>
+        <div class="bullet" data-section=".our-skills">
+            <div class="tooltip">Skills</div>
+        </div>
+
+        <div class="bullet" data-section=".gallery">
+            <div class="tooltip">Our Gallery</div>
+        </div>
+        <div class="bullet" data-section=".timeline">
+            <div class="tooltip">TimeLine</div>
+        </div>
+        <div class="bullet" data-section=".feature">
+            <div class="tooltip">Features</div>
+        </div>
+        <div class="bullet" data-section=".testimonial">
+            <div class="tooltip">Testimonials</div>
+        </div>
+    </div>
+    <div class="landing-page">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="header-area">
+                <div class="logo">Specal Template</div>
+                <div class="links-container">
+                    <ul class="links">
+                        <li><a href="#" data-section=".about-us">About</a></li>
+                        <li><a href="#" data-section=".our-skills">Skills</a></li>
+                        <li><a href="#" data-section=".gallery">Gallery</a></li>
+                        <li><a href="#" data-section=".timeline">TimeLine</a></li>
+                        <li><a href="#" data-section=".feature">Features</a></li>
+                        <li><a href="#" data-section=".testimonial">Testimonials</a></li>
+                    </ul>
+                    <button class="toggle-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="introduction-text">
+            <h1>We Are <span>Creative</span> Agency</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, adipisci earum quisquam ullam quibusdam,
+                vel molestiae commodi quam reiciendis mollitia.</p>
+        </div>
+    </div>
+    <div class="about-us">
+        <div class="container">
+            <div class="info-box">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro autem illo accusamus voluptatibus
+                    facere
+                    ullam dolore facilis suscipit delectus illum. Vitae id commodi praesentium explicabo officiis
+                    eveniet
+                    voluptate ab obcaecati.</p>
+            </div>
+            <div class="image-box">
+                <img src="imgs/about-us.jpg" alt="About Us Image">
+            </div>
+        </div>
+    </div>
+    <div class="our-skills">
+        <div class="container">
+            <h2>Our Skills</h2>
+            <div class="skill-box">
+                <div class="name">HTML</div>
+                <div class="progress">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="name">CSS</div>
+                <div class="progress">
+                    <span data-progress="90%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="name">JavaScript</div>
+                <div class="progress">
+                    <span data-progress="70%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="name">Python</div>
+                <div class="progress">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="name">PHP</div>
+                <div class="progress">
+                    <span data-progress="60%"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="gallery">
+        <div class="container">
+            <h2> our Gallery</h2>
+            <div class="image-box">
+                <img src="imgs/01.jpg" alt="Gallery Image">
+
+                <img src="imgs/02.jpg" alt="Gallery Image">
+
+                <img src="imgs/03.jpg" alt="Gallery Image">
+
+                <img src="imgs/04.jpg" alt="Gallery Image">
+
+                <img src="imgs/05.jpg" alt="Gallery Image">
+
+                <img src="imgs/06.png" alt="Gallery Image">
+
+                <img src="imgs/07.jpg">
+
+                <img src="imgs/08.jpg">
+
+                <img src="imgs/09.jpg">
+
+                <img src="imgs/10.jpg">
+            </div>
+        </div>
+    </div>
+    <div class="timeline">
+        <div class="container">
+            <div class="timeline-content">
+                <div class="year">2016</div>
+                <div class="left">
+                    <h3>Title Time</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti
+                        adipisci provident quod! Corporis qui adipisci, inventore a culpa obcaecati magni laboriosam
+                        soluta non praesentium harum pariatur cum?</p>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <h3>Title Time</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti
+                        adipisci provident quod! Corporis qui adipisci, inventore a culpa obcaecati magni laboriosam
+                        soluta non praesentium harum pariatur cum?</p>
+                </div>
+                <div class="clearfix"></div>
+                <div class="left">
+                    <h3>Title Time</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti
+                        adipisci provident quod! Corporis qui adipisci, inventore a culpa obcaecati magni laboriosam
+                        soluta non praesentium harum pariatur cum?</p>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <h3>Title Time</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti
+                        adipisci provident quod! Corporis qui adipisci, inventore a culpa obcaecati magni laboriosam
+                        soluta non praesentium harum pariatur cum?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="feature">
+        <div class="container">
+            <h2>Our Features</h2>
+            <div class="feat-box">
+                <img src="imgs/Icon_01.png" alt="">
+                <h4>Title</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+            <div class="feat-box">
+                <img src="imgs/Icon_02.png" alt="">
+                <h4>Title</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+            <div class="feat-box">
+                <img src="imgs/Icon_03.png" alt="">
+                <h4>Title</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+            <div class="feat-box">
+                <img src="imgs/Icon_04.png" alt="">
+                <h4>Title</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+            <div class="feat-box">
+                <img src="imgs/Icon_05.png" alt="">
+                <h4>Title</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+            <div class="feat-box">
+                <img src="imgs/Icon_06.png" alt="">
+                <h4>Develper</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet perspiciatis corrupti</p>
+            </div>
+        </div>
+    </div>
+    <div class="testimonial">
+        <h2>Testimonial</h2>
+        <div class="container">
+            <div class="box">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore qui provident, excepturi deleniti
+                    quisquam.</p>
+                <div class="info">
+                    <img src="https://picsum.photos/300/200" alt="">
+                    <div>
+                        <h4>John Doe</h4>
+                        <span>John Doe, CEO</span>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum quam velit porro quo animi magni
+                    quae e.</p>
+                <div class="info">
+                    <img src="https://picsum.photos/300/200" alt="">
+                    <div>
+                        <h4>John Doe</h4>
+                        <span>John Doe, CEO</span>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate ullam magni sint recusandae
+                    laudantium!</p>
+                <div class="info">
+                    <img src="https://picsum.photos/300/200" alt="">
+                    <div>
+                        <h4>John Doe</h4>
+                        <span>John Doe, CEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form action="">
+                <div class="left">
+                    <input type="text" placeholder="Your Name">
+                    <input type="text" placeholder="Your Phone Number">
+                    <input type="email" placeholder="Your Email">
+                    <input type="text" placeholder="Your Phone">
+                </div>
+                <div class="right">
+                    <textarea placeholder="Your Message" name="message"></textarea>
+                    <input type="submit" value="Send">
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy; 2021 <span>Leon</span> All Right Reserved</p>
+    </div>
+    <script src="JS/master.js"></script>
+</body>
+
+</html>
